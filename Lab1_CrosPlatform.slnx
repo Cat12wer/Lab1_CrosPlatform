@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Lab1_CrosPlatform/Lab1_CrosPlatform.csproj" />
+  <Project Path="Lab1_CrossPlatform_Console/Lab1_CrossPlatform_Console.csproj" />
+  <Project Path="Lab1_CrossPlatform_Test/Lab1_CrossPlatform_Test.csproj" />
+</Solution>
